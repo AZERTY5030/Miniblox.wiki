@@ -1,5 +1,5 @@
 located in
-MINIBLOXGAME.cs
+MINIBLOXGAME.cs (MINIBLOXGAME9, INPUT5, PG9)
 
 bool useIndependantInputs = false
 on every frame it calls ByteKeyUpdate()
